@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <!-- Якщо у вас інша версія .NET, змініть значення (net6.0, net7.0, net9.0 ...) -->
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RootNamespace>LongArithmetic</RootNamespace>
+
+    <!-- Налаштування для коректних вимірювань швидкодії: методи з циклами одразу
+         компілюються з повною оптимізацією, а фонове збирання сміття вимкнене. -->
+    <TieredPGO>false</TieredPGO>
+    <TieredCompilationQuickJitForLoops>false</TieredCompilationQuickJitForLoops>
+    <ConcurrentGarbageCollection>false</ConcurrentGarbageCollection>
+  </PropertyGroup>
+
+</Project>
