@@ -1,0 +1,14 @@
+C:\Users\admin\Desktop\LongArithmetic\bin\Release\net10.0\LongArithmetic.exe
+C:\Users\admin\Desktop\LongArithmetic\bin\Release\net10.0\LongArithmetic.deps.json
+C:\Users\admin\Desktop\LongArithmetic\bin\Release\net10.0\LongArithmetic.runtimeconfig.json
+C:\Users\admin\Desktop\LongArithmetic\bin\Release\net10.0\LongArithmetic.dll
+C:\Users\admin\Desktop\LongArithmetic\bin\Release\net10.0\LongArithmetic.pdb
+C:\Users\admin\Desktop\LongArithmetic\obj\Release\net10.0\LongArithmetic.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\admin\Desktop\LongArithmetic\obj\Release\net10.0\LongArithmetic.AssemblyInfoInputs.cache
+C:\Users\admin\Desktop\LongArithmetic\obj\Release\net10.0\LongArithmetic.AssemblyInfo.cs
+C:\Users\admin\Desktop\LongArithmetic\obj\Release\net10.0\LongArithmetic.csproj.CoreCompileInputs.cache
+C:\Users\admin\Desktop\LongArithmetic\obj\Release\net10.0\LongArithmetic.dll
+C:\Users\admin\Desktop\LongArithmetic\obj\Release\net10.0\refint\LongArithmetic.dll
+C:\Users\admin\Desktop\LongArithmetic\obj\Release\net10.0\LongArithmetic.pdb
+C:\Users\admin\Desktop\LongArithmetic\obj\Release\net10.0\LongArithmetic.genruntimeconfig.cache
+C:\Users\admin\Desktop\LongArithmetic\obj\Release\net10.0\ref\LongArithmetic.dll
