@@ -13,11 +13,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\admin\\Desktop\\LongArithmetic\\LongArithmetic.csproj",
+      "projectUniqueName": "C:\\Users\\admin\\Downloads\\LongArithmetic\\LongArithmetic.csproj",
       "projectName": "LongArithmetic",
-      "projectPath": "C:\\Users\\admin\\Desktop\\LongArithmetic\\LongArithmetic.csproj",
+      "projectPath": "C:\\Users\\admin\\Downloads\\LongArithmetic\\LongArithmetic.csproj",
       "packagesPath": "C:\\Users\\admin\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\admin\\Desktop\\LongArithmetic\\obj\\",
+      "outputPath": "C:\\Users\\admin\\Downloads\\LongArithmetic\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\admin\\AppData\\Roaming\\NuGet\\NuGet.Config"
